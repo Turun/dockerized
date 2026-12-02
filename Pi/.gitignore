@@ -2,3 +2,9 @@
 # prometheus request comes in and give the data back in a format 
 # that prometheus can understand.
 hoymiles_prometheus_client
+
+
+
+# my reddit backup 
+# also it's own git project, does not need to be tracked
+backupreddit

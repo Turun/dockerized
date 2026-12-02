@@ -57,3 +57,7 @@ dawarich.local.{$HOSTNAME}:80 dawarich.vpn.{$HOSTNAME}:80 {
 syncthing.vpn.{$HOSTNAME}:80 syncthing.local.{$HOSTNAME}:80 {
 	reverse_proxy syncthing:8384
 }
+
+backupreddit.vpn.{$HOSTNAME}:80 backupreddit.local.{$HOSTNAME}:80 {
+	reverse_proxy backupreddit:8000
+}
