@@ -11,7 +11,7 @@ services:
     expose:
       - "3000"
     ports:
-      - "22:22"
+      - "10.8.0.4:22:22"
     volumes:
       - "/data/gitea:/data"
     networks:
