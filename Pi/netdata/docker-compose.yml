@@ -2,19 +2,19 @@ version: '3'
 
 services:
   netdata:
-    image: "netdata/netdata:v1.45.4"
+    image: "netdata/netdata:v2.13.0"
     container_name: netdata
     hostname: Nienna
-    pid: host
+    #pid: host
     # network_mode: host  # conflicts with my dockeronly network. But changing from dockeronly network to hostnetwork somehow breaks the app. And even though host network mode is suggested by the documentation it seems to be working fine with my dockeronly network stack
     restart: unless-stopped
     expose:
       - 19999
     cap_add:
       - SYS_PTRACE
-      - SYS_ADMIN
-    security_opt:
-      - apparmor:unconfined
+    #  - SYS_ADMIN
+    #security_opt:
+    #  - apparmor:unconfined
     volumes:
       - /data/netdata/config:/etc/netdata
       - /data/netdata/lib:/var/lib/netdata
