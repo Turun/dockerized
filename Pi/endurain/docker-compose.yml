@@ -3,7 +3,7 @@ version: "3.5"
 services:
   endurain:
     container_name: endurain-app
-    image: codeberg.org/endurain-project/endurain:latest
+    image: ghcr.io/endurain-project/endurain:latest
     env_file:
       - .env  # LOCAL_PATH, {DB,POSTGRESS}_PASSWORD, {SECRET,FERNT}_KEY, ENDURAIN_HOST
     environment:

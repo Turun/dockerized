@@ -2,7 +2,7 @@
 services:
   grafana:
     container_name: "grafana"
-    image: "grafana/grafana-oss:latest-ubuntu"
+    image: "grafana/grafana:13.2"
     restart: "unless-stopped"
     expose:
       - 3000

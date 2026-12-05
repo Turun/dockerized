@@ -31,8 +31,6 @@ services:
     restart: always
     healthcheck:
       disable: false
-    labels:
-      - "com.centurylinklabs.watchtower.enable=false"
     deploy:
       resources:
         limits:
@@ -59,8 +57,6 @@ services:
     restart: always
     healthcheck:
       disable: false
-    labels:
-      - "com.centurylinklabs.watchtower.enable=false"
     deploy:
       resources:
         limits:
